@@ -1,6 +1,6 @@
 # South Georgia Fishing
 
-Version 1.07. A first-person fishing game set around Albany, Georgia in 1985, drawn entirely in vectors. 22 waters and 68 named fishing spots across Dougherty, Worth and Lee counties.
+Version 1.08. A first-person fishing game set around Albany, Georgia in 1985, drawn entirely in vectors. 22 waters and 68 named fishing spots across Dougherty, Worth and Lee counties.
 
 **[Play it here](https://musicmaniact.github.io/South-Georgia-Fishing/)**
 
@@ -8,7 +8,7 @@ Version 1.07. A first-person fishing game set around Albany, Georgia in 1985, dr
 
 ## Play
 
-- **Phone:** open the link and turn the phone sideways.
+- **Phone:** open the link. The game turns itself sideways, even with rotation lock on. On an iPhone, Share > Add to Home Screen gives it the whole screen.
 - **Computer:** open the link, or download `index.html` and double-click it.
 
 The whole game is the one file, `index.html`. It has nothing to install or build, and it loads nothing else from the internet. It needs a browser with WebGL 2.

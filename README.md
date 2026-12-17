@@ -1,8 +1,10 @@
 # South Georgia Fishing
 
-Version 1.12. A first-person fishing game set around Albany, Georgia in 1985, drawn entirely in vectors. 22 waters and 68 named fishing spots across Dougherty, Worth and Lee counties.
+Version 1.13. A first-person fishing game set around Albany, Georgia in 1985, drawn entirely in vectors. 22 waters and 68 named fishing spots across Dougherty, Worth and Lee counties.
 
 **[Play it here](https://musicmaniact.github.io/South-Georgia-Fishing/)**
+
+![The Flint River dam at Albany](screenshots/flint-river-dam.jpg)
 
 ![Sunset on the creek](screenshots/sunset.jpg)
 
